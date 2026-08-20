@@ -1,11 +1,11 @@
 # Pinksale Clone — White-Label Crypto IDO Launchpad & Token Sale Platform by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxico.mimeld.com)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/pinksale-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/pinksale-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/pinksale-clone/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/pinksale-clone/#features)
 
-**MXIco** is a production-ready, white-label Pinksale clone: a complete IDO launchpad with staking, tier allocation, vesting, and admin console — delivered with **100% source code ownership** in **6 working days**.
+**MXDemo** is a production-ready, white-label Pinksale clone: a complete IDO launchpad with staking, tier allocation, vesting, and admin console — delivered with **100% source code ownership** in **6 working days**.
 
 > 🚀 **See it running before you talk to anyone.** Live investor app, project dashboard, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/pinksale-clone#demo). No sales call required.
 
@@ -16,7 +16,7 @@
 | Environment | URL | What you can test |
 |---|---|---|
 | 📱 Investor App | [mas.mimeld.com](https://mas.mimeld.com) | Browse IDOs, stake, allocate, claim tokens |
-| 🌐 Web Portal | [mxico.mimeld.com](https://mxico.mimeld.com) | Full IDO dashboard in the browser |
+| 🌐 Web Portal | [mxdemo.mimeld.com](https://mxdemo.mimeld.com) | Full IDO dashboard in the browser |
 | 🚀 Project Console | [Solution page → Demo](https://miracuves.com/pinksale-clone#demo) | Submit project, set tiers, track allocations |
 | 🛠️ Admin Console | [Solution page → Demo](https://miracuves.com/pinksale-clone#demo) | Projects, pools, KYC, vesting, analytics |
 
@@ -71,7 +71,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$2,499**, transparent on the [solution page](https://miracuves.com/pinksale-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$2,499**, transparent on the [solution page](https://miracuves.com/pinksale-clone/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -80,10 +80,12 @@ Custom IDO launchpads run $100k–$500k and 4–9 months. A proven white-label b
 ## 📚 Resources
 
 - 📖 [Pinksale Clone — Full Solution Page](https://miracuves.com/pinksale-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Crypto Launchpad Cost in 2026?](https://miracuves.com/pinksale-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Pinksale Clone Script in 2026](https://miracuves.com/pinksale-clone/blog/) features, pricing & launch guide
-- 🧠 [Tier-Based Allocation Mechanics Explained](https://miracuves.com/pinksale-clone/blog/) staking, tiers, anti-bot math
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/pinksale-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Crypto Launchpad Cost in 2026?](https://miracuves.com/pinksale-clone#features) pricing breakdown & what's included
+- 📝 [Best Pinksale Clone Script in 2026](https://miracuves.com/pinksale-clone#features) features, pricing & launch guide
+- 🧠 [Tier-Based Allocation Mechanics Explained](https://miracuves.com/pinksale-clone#features) staking, tiers, anti-bot math
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/pinksale-clone#faq) every claim we make, verified
+- 💻 [Pinksale Clone — Technical Stack](https://miracuves.com/pinksale-clone#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Pinksale Clone — How It Works / User Flow](https://miracuves.com/pinksale-clone#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -95,7 +97,7 @@ Custom IDO launchpads run $100k–$500k and 4–9 months. A proven white-label b
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/pinksale-clone/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/pinksale-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: pinksale clone, pinksale clone script, IDO launchpad, token sale, white label launchpad, BSCPad, Polkastarter, Flutter IDO app, Node.js launchpad*
 
@@ -106,9 +108,9 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Pinksale Clone
-{MX_NAME}         MXIco
+{MX_NAME}         MXDemo
 {CATEGORY}        Crypto IDO Launchpad & Token Sale Platform
-{DEMO_WEB}        mxico.mimeld.com
+{DEMO_WEB}        mxdemo.mimeld.com
 {PRICE}           $2,499
 {SLUG}            pinksale-clone
 {SOLUTION_URL}    https://miracuves.com/pinksale-clone/
